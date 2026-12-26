@@ -1,0 +1,5 @@
+.build/
+.swiftpm/
+AirTune.app/
+.DS_Store
+*.iconset/
