@@ -1,5 +1,7 @@
 .build/
 .swiftpm/
 AirTune.app/
+.dmg-staging/
+*.dmg
 .DS_Store
 *.iconset/
